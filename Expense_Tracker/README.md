@@ -24,4 +24,4 @@ A simple and user-friendly Expense Tracker app built with React. This app allows
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/yourusername/expense-tracker.git
+   git clone  https://github.com/Oseichukwu/Expense-tracker.git
